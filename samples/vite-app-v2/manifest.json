@@ -1,0 +1,48 @@
+{
+  "src/main.tsx": {
+    "file": "assets/index.js",
+    "name": "index",
+    "src": "src/main.tsx",
+    "isEntry": true,
+    "imports": [
+      "_vendor-react.js",
+      "_shared-ui.js",
+      "_analytics-sdk.js"
+    ],
+    "dynamicImports": [
+      "src/pages/Charts.tsx"
+    ],
+    "css": [
+      "assets/main.css"
+    ],
+    "assets": [
+      "assets/logo.svg",
+      "assets/hero-banner.png",
+      "assets/inter-latin.woff2"
+    ]
+  },
+  "_vendor-react.js": {
+    "file": "assets/vendor-react.js",
+    "name": "vendor-react"
+  },
+  "_shared-ui.js": {
+    "file": "assets/shared-ui.js",
+    "name": "shared-ui",
+    "imports": [
+      "_vendor-react.js"
+    ]
+  },
+  "_analytics-sdk.js": {
+    "file": "assets/analytics-sdk.js",
+    "name": "analytics-sdk"
+  },
+  "src/pages/Charts.tsx": {
+    "file": "assets/charts.js",
+    "name": "charts",
+    "src": "src/pages/Charts.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_shared-ui.js"
+    ]
+  }
+}

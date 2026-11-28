@@ -1,0 +1,6 @@
+{
+  "name": "BundleScope",
+  "description": "Understand every byte in your build. A production-grade JavaScript and frontend build analyzer with real Gzip/Brotli compression measurement, build metadata parsing, interactive treemap, baseline comparison, performance budgets, and CLI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

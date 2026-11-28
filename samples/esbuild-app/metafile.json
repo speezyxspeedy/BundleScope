@@ -1,0 +1,61 @@
+{
+  "inputs": {
+    "src/index.ts": {
+      "bytes": 18200
+    },
+    "node_modules/preact/dist/preact.module.js": {
+      "bytes": 24500
+    },
+    "node_modules/zod/lib/index.mjs": {
+      "bytes": 46200
+    },
+    "src/editor/markdown.ts": {
+      "bytes": 54100
+    },
+    "src/styles/app.css": {
+      "bytes": 34119
+    }
+  },
+  "outputs": {
+    "dist/app.js": {
+      "bytes": 109369,
+      "entryPoint": "src/index.ts",
+      "cssBundle": "dist/app.css",
+      "imports": [
+        {
+          "path": "dist/chunks/editor.js",
+          "kind": "dynamic-import"
+        }
+      ],
+      "inputs": {
+        "node_modules/zod/lib/index.mjs": {
+          "bytesInOutput": 56871
+        },
+        "node_modules/preact/dist/preact.module.js": {
+          "bytesInOutput": 28435
+        },
+        "src/index.ts": {
+          "bytesInOutput": 24061
+        }
+      }
+    },
+    "dist/chunks/editor.js": {
+      "bytes": 75184,
+      "imports": [],
+      "inputs": {
+        "src/editor/markdown.ts": {
+          "bytesInOutput": 75184
+        }
+      }
+    },
+    "dist/app.css": {
+      "bytes": 34119,
+      "imports": [],
+      "inputs": {
+        "src/styles/app.css": {
+          "bytesInOutput": 34119
+        }
+      }
+    }
+  }
+}

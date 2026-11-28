@@ -1,0 +1,131 @@
+{
+  "entrypoints": {
+    "main": {
+      "name": "main",
+      "chunks": [
+        "vendors",
+        "main"
+      ],
+      "assets": [
+        {
+          "name": "vendors.bundle.js"
+        },
+        {
+          "name": "main.bundle.js"
+        },
+        {
+          "name": "styles.css"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "name": "vendors.bundle.js",
+      "size": 213269,
+      "chunkNames": [
+        "vendors"
+      ]
+    },
+    {
+      "name": "main.bundle.js",
+      "size": 99957,
+      "chunkNames": [
+        "main"
+      ]
+    },
+    {
+      "name": "reports.async.js",
+      "size": 59404,
+      "chunkNames": [
+        "reports"
+      ]
+    },
+    {
+      "name": "styles.css",
+      "size": 39813,
+      "chunkNames": [
+        "main"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "vendors",
+      "names": [
+        "vendors"
+      ],
+      "files": [
+        "vendors.bundle.js"
+      ],
+      "size": 213269,
+      "initial": true,
+      "entry": false,
+      "parents": [],
+      "children": [
+        "main"
+      ],
+      "modules": [
+        {
+          "name": "./node_modules/react-dom/cjs/react-dom.production.min.js",
+          "size": 128000
+        },
+        {
+          "name": "./node_modules/lodash-es/index.js",
+          "size": 68000
+        }
+      ]
+    },
+    {
+      "id": "main",
+      "names": [
+        "main"
+      ],
+      "files": [
+        "main.bundle.js",
+        "styles.css"
+      ],
+      "size": 99957,
+      "initial": true,
+      "entry": true,
+      "parents": [
+        "vendors"
+      ],
+      "children": [
+        "reports"
+      ],
+      "modules": [
+        {
+          "name": "./src/App.tsx",
+          "size": 42000
+        },
+        {
+          "name": "./src/store/index.ts",
+          "size": 24000
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "names": [
+        "reports"
+      ],
+      "files": [
+        "reports.async.js"
+      ],
+      "size": 59404,
+      "initial": false,
+      "entry": false,
+      "parents": [
+        "main"
+      ],
+      "children": [],
+      "modules": [
+        {
+          "name": "./src/features/reports/PdfExporter.ts",
+          "size": 48000
+        }
+      ]
+    }
+  ]
+}

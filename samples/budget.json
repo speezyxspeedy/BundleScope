@@ -1,0 +1,8 @@
+{
+  "totalRawBytes": 600000,
+  "totalGzipBytes": 260000,
+  "totalBrotliBytes": 220000,
+  "maxJavaScriptBytes": 420000,
+  "maxCssBytes": 80000,
+  "maxSingleAssetBytes": 220000
+}
